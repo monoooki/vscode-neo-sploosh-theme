@@ -1,0 +1,49 @@
+{
+  "name": "neo-sploosh-theme",
+  "displayName": "Neo Sploosh",
+  "publisher": "monoooki",
+  "version": "1.0.5",
+  "description": "Cool blues, soft grays, electric yellow pops for a crisp light-first theme.",
+  "icon": "assets/icon.png",
+  "galleryBanner": {
+    "color": "#F2F6FB",
+    "theme": "light"
+  },
+  "engines": {
+    "vscode": "^1.84.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "neo sploosh",
+    "splatoon",
+    "blue",
+    "dark theme",
+    "light theme"
+  ],
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://github.com/monoooki/vscode-neo-sploosh-theme#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/monoooki/vscode-neo-sploosh-theme"
+  },
+  "bugs": {
+    "url": "https://github.com/monoooki/vscode-neo-sploosh-theme/issues"
+  },
+  "qna": false,
+  "contributes": {
+    "themes": [
+      {
+        "label": "Neo Sploosh Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/neo-sploosh-dark-color-theme.json"
+      },
+      {
+        "label": "Neo Sploosh Light",
+        "uiTheme": "vs",
+        "path": "./themes/neo-sploosh-light-color-theme.json"
+      }
+    ]
+  }
+}
